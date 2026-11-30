@@ -1,6 +1,29 @@
 <div align="center">
 
-# Mediroza Hospital — Authorized Penetration Testing Project
+# 🏥 Mediroza General Hospital – Penetration Testing & Vulnerability Assessment
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Skill-Cybersecurity-404040?style=flat-square&labelColor=C00000" />
+  <img src="https://img.shields.io/badge/Platform-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tool-Nmap-0070C0?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Tool-DNSRecon-238F89?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Tool-WhatWeb-404040?style=flat-square&labelColor=C00000" />
+  <img src="https://img.shields.io/badge/Tool-Burp%20Suite-E87500?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Tool-WAFW00F-557C94?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Tool-cURL-404040?style=flat-square&labelColor=C00000" />
+  <img src="https://img.shields.io/badge/Tool-WHOIS-238F89?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Focus-Penetration%20Testing-404040?style=flat-square&labelColor=C00000" />
+  <img src="https://img.shields.io/badge/Focus-Vulnerability%20Assessment-E87500?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Focus-Web%20Application%20Security-0070C0?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Focus-SQL%20Injection-404040?style=flat-square&labelColor=C00000" />
+  <img src="https://img.shields.io/badge/Ethical%20Hacking-E87500?style=flat-square&labelColor=000000&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-404040?style=flat-square&labelColor=0070C0&logo=github&logoColor=white" />
+</p>
+
+
+</div>
+
+---
 
 **Cybersecurity & Ethical Hacking Internship · Networkwalks · Week 4**
 
