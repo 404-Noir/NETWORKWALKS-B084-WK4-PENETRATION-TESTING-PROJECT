@@ -1,9 +1,8 @@
-# networkwalks-B0xx-week4-Capstone-Project
-## Penetration Testing Report for [Target Organization Name]
-
-### Web Application Security Assessment
-
 <div align="center">
+
+# Mediroza Hospital — Authorized Penetration Testing Project
+
+**Cybersecurity & Ethical Hacking Internship · Networkwalks · Week 4**
 
 | | |
 |---|---|
